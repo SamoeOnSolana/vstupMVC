@@ -1,0 +1,19 @@
+@model App1.Models.ContactForm
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "контакт";
+}
+<h1>контактна форма</h1>
+<form method="post" action="/Contact/Submit">
+    <label>імя
+        <input asp-for="Name" />
+    </label>
+    <label>email
+        <input asp-for="Email" />
+    </label>
+    <label>повідомлення
+        <textarea asp-for="Message"></textarea>
+    </label>
+    <button type="submit">відправити</button>
+</form>
+

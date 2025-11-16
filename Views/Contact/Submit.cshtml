@@ -1,0 +1,11 @@
+@model App1.Models.ContactForm
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "відправлено";
+}
+<h1>дані відправлені</h1>
+<p><strong>імя:</strong> @Model.Name</p>
+<p><strong>email:</strong> @Model.Email</p>
+<p><strong>повідомлення:</strong> @Model.Message</p>
+<a href="/Contact">назад</a>
+

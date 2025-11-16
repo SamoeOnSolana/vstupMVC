@@ -1,0 +1,35 @@
+@model IEnumerable<App1.Models.TodoItem>
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "todo";
+}
+<h1>список задач</h1>
+<form method="post" action="/Todo/Add">
+    <input type="text" name="title" placeholder="нова задача" />
+    <button type="submit">додати</button>
+    </form>
+<table>
+    <thead>
+        <tr>
+            <th>назва</th>
+            <th>статус</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+    @foreach (var t in Model)
+    {
+        <tr>
+            <td>@t.Title</td>
+            <td>@(t.IsCompleted ? "готово" : "в процесі")</td>
+            <td>
+                <form method="post" action="/Todo/ToggleComplete">
+                    <input type="hidden" name="id" value="@t.Id" />
+                    <button type="submit">змінити</button>
+                </form>
+            </td>
+        </tr>
+    }
+    </tbody>
+    </table>
+

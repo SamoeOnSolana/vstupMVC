@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - мій сайт</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/milligram@1.4.1/dist/milligram.min.css" />
+</head>
+<body>
+    <nav class="container-fluid">
+        <ul>
+            <li><strong>мій блог</strong></li>
+        </ul>
+        <ul>
+            <li><a href="/Posts">пости</a></li>
+            <li><a href="/Contact">контакт</a></li>
+            <li><a href="/Todo">todo</a></li>
+        </ul>
+    </nav>
+    <main class="container">
+        @RenderBody()
+    </main>
+</body>
+</html>
+

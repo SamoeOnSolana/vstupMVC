@@ -1,0 +1,10 @@
+@model App1.Models.Post
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "деталі";
+}
+<h1>@Model.Title</h1>
+<p><strong>автор:</strong> @Model.Author</p>
+<p>@Model.Content</p>
+<a href="/Posts">назад</a>
+

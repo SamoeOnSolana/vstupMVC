@@ -1,0 +1,20 @@
+@model App1.Models.Post
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "створити пост";
+}
+<h1>створити пост</h1>
+<form method="post" action="/Posts/Create">
+    <label>заголовок
+        <input asp-for="Title" />
+    </label>
+    <label>контент
+        <textarea asp-for="Content"></textarea>
+    </label>
+    <label>автор
+        <input asp-for="Author" />
+    </label>
+    <button type="submit">додати</button>
+</form>
+<a href="/Posts">назад</a>
+

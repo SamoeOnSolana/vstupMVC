@@ -1,0 +1,27 @@
+@model IEnumerable<App1.Models.Post>
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "пости";
+}
+<h1>список постів</h1>
+<a href="/Posts/Create" role="button">додати пост</a>
+<table>
+    <thead>
+        <tr>
+            <th>заголовок</th>
+            <th>автор</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+    @foreach (var p in Model)
+    {
+        <tr>
+            <td>@p.Title</td>
+            <td>@p.Author</td>
+            <td><a href="/Posts/Details/@Model.ToList().IndexOf(p)">деталі</a></td>
+        </tr>
+    }
+    </tbody>
+    </table>
+
